@@ -9,7 +9,7 @@ configMapGenerator:
 images:
 - name: authzed/spicedb-kubeapi-proxy:dev
   newName: kind.local/spicedb-kubeapi-proxy
-  newTag: cd53bb7c5e6dc804e0580243b17a301226dec1fc40bfc4dd1a9defa13ee6e82c
+  newTag: b9bac6af599e41456842daaa84a39006b4ec8ac93bfff039a0040456663fdd62
 kind: Kustomization
 resources:
 - proxy.yaml
